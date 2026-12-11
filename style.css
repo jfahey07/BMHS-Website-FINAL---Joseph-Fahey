@@ -1,0 +1,201 @@
+/* ---------- whole page ---------- */
+body {
+  margin: 0;
+  background: #221e3a;
+  font-family: Outfit, Arial, sans-serif;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+h1, h2, h3 {
+  font-family: "Alegreya Sans SC", serif;
+}
+
+/* ---------- top of the page ---------- */
+header {
+  height: 150px;
+  padding: 15px 40px;
+  color: white;
+}
+.logo {
+  width: 220px;
+  float: left;
+  margin-right: 10px;
+}
+header h2 {
+  margin: 0;
+  padding-top: 25px;
+  font-size: 52px;
+}
+header h2 span {
+  font-size: 34px;
+}
+.login {
+  float: right;
+  font-size: 14px;
+}
+
+/* ---------- menu ---------- */
+nav {
+  text-align: center;
+  padding: 10px 0 20px 0;
+}
+nav a {
+  padding: 12px 45px;
+  font-size: 20px;
+}
+nav a:hover {
+  background: #55467f;
+}
+.here {
+  background: #55467f;
+}
+
+/* ---------- home page: big picture + text ---------- */
+.hero {
+  background: #e0dcdc;
+  overflow: hidden;
+}
+.hero img {
+  float: left;
+  width: 45%;
+}
+.hero div {
+  float: right;
+  width: 55%;
+  padding-top: 200px;
+  text-align: center;
+}
+.hero h1 {
+  margin: 0;
+  font-size: 54px;
+  color: #221e3a;
+}
+.hero h1 span {
+  font-size: 34px;
+}
+.hero p {
+  width: 560px;
+  margin: 30px auto;
+  font-size: 24px;
+  line-height: 1.5;
+}
+.button {
+  background: #55467f;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+/* ---------- home page: blog ---------- */
+.blogtitle {
+  margin: 0;
+  padding: 25px;
+  text-align: center;
+  font-size: 48px;
+  color: white;
+}
+.blog {
+  background: #e6d8cd;
+  padding: 40px 0 60px 0;
+  text-align: center;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  width: 800px;
+  margin: 0 auto 30px auto;
+}
+.card {
+  width: 350px;
+  margin: 20px;
+  padding-bottom: 10px;
+  background: white;
+  border: 3px solid #221e3a;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 10px;
+  font-family: Outfit, Arial, sans-serif;
+  font-weight: normal;
+  font-size: 22px;
+}
+.card p {
+  margin: 5px 15px;
+  font-size: 15px;
+}
+
+/* ---------- about page ---------- */
+.about {
+  background: #e6d8cd;
+  padding: 40px 0 80px 0;
+}
+.about h1 {
+  margin: 0 0 30px 0;
+  text-align: center;
+  font-size: 56px;
+  color: #221e3a;
+}
+.story {
+  width: 700px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.photos {
+  width: 760px;
+  margin: 50px auto 0 auto;
+  text-align: center;
+}
+.photos img {
+  width: 350px;
+  margin: 10px;
+}
+
+/* ---------- bottom of the page ---------- */
+footer {
+  padding: 40px;
+  color: white;
+  font-size: 15px;
+}
+.row {
+  display: flex;
+}
+.left {
+  width: 25%;
+}
+.quote {
+  width: 50%;
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.5;
+}
+.right {
+  width: 25%;
+  text-align: right;
+  line-height: 2;
+}
+.bottom {
+  margin-top: 30px;
+  overflow: hidden;
+}
+.star {
+  float: left;
+  height: 55px;
+}
+.social {
+  float: right;
+}
+.social img {
+  height: 50px;
+  margin-left: 20px;
+}
+
+
