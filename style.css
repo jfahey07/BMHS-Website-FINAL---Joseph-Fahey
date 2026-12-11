@@ -1,4 +1,3 @@
-/* ---------- whole page ---------- */
 body {
   margin: 0;
   background: #221e3a;
@@ -12,7 +11,6 @@ h1, h2, h3 {
   font-family: "Alegreya Sans SC", serif;
 }
 
-/* ---------- top of the page ---------- */
 header {
   height: 150px;
   padding: 15px 40px;
@@ -36,7 +34,6 @@ header h2 span {
   font-size: 14px;
 }
 
-/* ---------- menu ---------- */
 nav {
   text-align: center;
   padding: 10px 0 20px 0;
@@ -52,7 +49,6 @@ nav a:hover {
   background: #55467f;
 }
 
-/* ---------- home page: big picture + text ---------- */
 .hero {
   background: #e0dcdc;
   overflow: hidden;
@@ -88,7 +84,6 @@ nav a:hover {
   font-size: 20px;
 }
 
-/* ---------- home page: blog ---------- */
 .blogtitle {
   margin: 0;
   padding: 25px;
@@ -132,7 +127,6 @@ nav a:hover {
   font-size: 15px;
 }
 
-/* ---------- about page ---------- */
 .about {
   background: #e6d8cd;
   padding: 40px 0 80px 0;
@@ -159,7 +153,6 @@ nav a:hover {
   margin: 10px;
 }
 
-/* ---------- bottom of the page ---------- */
 footer {
   padding: 40px;
   color: white;
